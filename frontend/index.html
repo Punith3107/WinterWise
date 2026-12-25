@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WinterWise | Predict Your Safest Time</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="snow"></canvas>
+
+    <div class="app">
+        <header>
+            <a class="logo" href="#">
+                <span class="logo-icon">❄</span>
+                WinterWise
+            </a>
+            <div class="header-status">
+                <span class="status-dot"></span>
+                WINTER INTELLIGENCE
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-badge">✦ SMART WINTER ACTIVITY PLANNER</div>
+
+                <h1>
+                    Don't just predict the weather.
+                    <span>Predict your safest time.</span>
+                </h1>
+
+                <p class="description">
+                    Every hour brings different conditions.
+                    Find your perfect window for safer outdoor activities
+                    with intelligent weather insights.
+                </p>
+
+                <div class="hero-stats">
+                    <div>
+                        <span class="stat-icon">❄</span>
+                        <span>Weather-aware</span>
+                    </div>
+                    <div>
+                        <span class="stat-icon">◈</span>
+                        <span>Activity-specific</span>
+                    </div>
+                    <div>
+                        <span class="stat-icon">◷</span>
+                        <span>Time-optimized</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="planner">
+                <div class="planner-heading">
+                    <div>
+                        <p class="section-label">YOUR NEXT OUTDOOR PLAN</p>
+                        <h2>Find your safe window</h2>
+                    </div>
+                    <div class="planner-icon">❄</div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="activity">CHOOSE ACTIVITY</label>
+                        <div class="select-wrap">
+                            <span class="field-icon">◈</span>
+                            <select id="activity">
+                                <option value="walking">🚶 Walking</option>
+                                <option value="cycling">🚴 Cycling</option>
+                                <option value="sports">⚽ Outdoor Sports</option>
+                                <option value="travel">🚗 Travel</option>
+                            </select>
+                            <span class="select-arrow">⌄</span>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="city">YOUR LOCATION</label>
+                        <div class="input-wrap">
+                            <span class="field-icon">⌖</span>
+                            <input type="text" id="city" placeholder="Enter your city..." autocomplete="off">
+                        </div>
+                    </div>
+                </div>
+
+                <button id="analyzeBtn">
+                    <span>Find My Safest Time</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+                <p class="privacy-note">✧ Personalized outdoor safety insights</p>
+            </section>
+
+            <section class="results" id="results">
+                <div class="result-card">
+                    <div class="result-top">
+                        <span class="result-badge">WINTER TIME MACHINE</span>
+                        <span class="result-symbol">◷</span>
+                    </div>
+                    <h2>Your safest time is waiting.</h2>
+                    <p>Choose an activity and location to begin your winter safety analysis.</p>
+                    <div class="result-placeholder">
+                        <span>❄</span>
+                        <span>Your forecast insights will appear here</span>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-logo">❄ WinterWise</div>
+            <p>Smarter decisions for safer winters.</p>
+            <span>WEATHER · TIME · SAFETY</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
